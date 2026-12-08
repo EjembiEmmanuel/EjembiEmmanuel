@@ -2,11 +2,10 @@
 
 # Hi, I'm Emmanuel Ejembi 👋
 
-### Software Engineer · AI Enthusiast
+### Software Engineer
 
-I build reliable, scalable systems and turn complex problems into clean, maintainable code.  
-Currently focused on [Chainrails](https://chainrails.io).  
-Always curious, always shipping.
+I build reliable, scalable systems and turn complex problems into working solutions.  
+Currently focused on building Fintech applications.
 
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/ejembioche50)
 [![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ejembioche50@gmail.com)
@@ -17,7 +16,7 @@ Always curious, always shipping.
 
 ## About Me
 
-I'm a software engineer who enjoys working at the intersection of **performance, clarity, and real-world impact**. I care about writing code that's easy to reason about, systems that scale gracefully, and products that solve meaningful problems.
+I'm a software engineer who enjoys working at the intersection of **performance, clarity, and real-world impact**. I care about building systems that scale gracefully, and products that solve meaningful problems.
 
 **What drives me:**
 - Designing **scalable backend architectures** and resilient APIs
@@ -25,7 +24,7 @@ I'm a software engineer who enjoys working at the intersection of **performance,
 - Building on **blockchain** and decentralized systems where trust and transparency matter
 - Contributing to **open source** and learning in public
 
-**Currently working on:** [Chainrails](https://chainrails.io) - a financial routing layer for modern applications.
+**Currently working on:** [Onstacks](https://onstacks.io) - The financial operating system fintechs, banks and enterprises build on to move money at internet speed.
 
 ---
 
